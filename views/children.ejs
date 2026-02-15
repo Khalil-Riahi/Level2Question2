@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Available Children</title>
+</head>
+<body>
+
+  <h1>Available Children</h1>
+
+  <% children.forEach(child => { %>
+    <div>
+      <h3><%= child.name %></h3>
+      <p>Age: <%= child.age %></p>
+      <p>Gender: <%= child.gender %></p>
+
+      <form action="/api/apply" method="POST">
+        <input type="hidden" name="familyId" value="<%= familyId %>" />
+        <input type="hidden" name="childId" value="<%= child._id %>" />
+        <button type="submit">Apply for Adoption</button>
+      </form>
+
+      <hr />
+    </div>
+  <% }) %>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Child</title>
+</head>
+<body>
+
+  <h1>Admin - Add Child</h1>
+
+  <form action="/admin/add-child" method="POST">
+    <input type="text" name="name" placeholder="Name" required />
+    <br /><br />
+
+    <input type="number" name="age" placeholder="Age" required />
+    <br /><br />
+
+    <select name="gender">
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+    <br /><br />
+
+    <input type="text" name="medicalNeeds" placeholder="Medical Needs" />
+    <br /><br />
+
+    <input type="text" name="personality" placeholder="Personality" />
+    <br /><br />
+
+    <button type="submit">Add Child</button>
+  </form>
+
+</body>
+</html>
